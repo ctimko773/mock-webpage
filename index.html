@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hearth & Grind Coffee Co.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+ 
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo">Hearth & Grind</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </div>
+</header>
+ 
+<section class="hero">
+  <div class="hero-content">
+    <p class="eyebrow">Roasted slow. Poured warm.</p>
+    <h1>A cup worth<br>slowing down for.</h1>
+    <p class="hero-sub">Small-batch coffee roasted three blocks from where you're sitting.</p>
+    <a href="#menu" class="btn-primary">See the menu</a>
+  </div>
+  <div class="hero-slideshow" id="slideshow">
+    <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=80')"></div>
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=900&q=80')"></div>
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1504630083234-14187a9df0f5?w=900&q=80')"></div>
+    <div class="slide-dots" id="slideDots"></div>
+  </div>
+</section>
+ 
+<section class="menu" id="menu">
+  <h2>The Menu</h2>
+  <div class="filter-bar" id="filterBar">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="espresso">Espresso</button>
+    <button class="filter-btn" data-filter="brew">Brewed</button>
+    <button class="filter-btn" data-filter="food">Food</button>
+  </div>
+  <div class="menu-grid" id="menuGrid">
+    <article class="menu-item" data-category="espresso">
+      <h3>Cortado</h3>
+      <p>Equal parts espresso and steamed milk.</p>
+      <span class="price">$4.50</span>
+    </article>
+    <article class="menu-item" data-category="espresso">
+      <h3>Americano</h3>
+      <p>Double shot, hot water, nothing else.</p>
+      <span class="price">$3.75</span>
+    </article>
+    <article class="menu-item" data-category="brew">
+      <h3>Pour Over</h3>
+      <p>Single-origin, brewed to order.</p>
+      <span class="price">$5.00</span>
+    </article>
+    <article class="menu-item" data-category="brew">
+      <h3>Cold Brew</h3>
+      <p>Steeped 18 hours, served over ice.</p>
+      <span class="price">$4.75</span>
+    </article>
+    <article class="menu-item" data-category="food">
+      <h3>Brown Butter Scone</h3>
+      <p>Baked fresh every morning.</p>
+      <span class="price">$3.25</span>
+    </article>
+    <article class="menu-item" data-category="food">
+      <h3>Almond Croissant</h3>
+      <p>Laminated daily, finished with sliced almonds.</p>
+      <span class="price">$4.00</span>
+    </article>
+  </div>
+</section>
+ 
+<section class="about" id="about">
+  <div class="about-text">
+    <h2>Small roastery, big mornings.</h2>
+    <p>We've been roasting in small batches since 2019, sourcing direct from growers we know by name. Every cup is pulled to order, no exceptions.</p>
+  </div>
+</section>
+ 
+<section class="visit" id="visit">
+  <h2>Stop by</h2>
+  <div class="visit-grid">
+    <div class="visit-info">
+      <p><strong>Hours</strong><br>Mon–Fri 6:30am–5pm<br>Sat–Sun 7:30am–4pm</p>
+      <p><strong>Address</strong><br>118 Mill Street<br>Bernville, PA</p>
+    </div>
+    <form class="contact-form" id="contactForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" required>
+      <label for="email">Email</label>
+      <input type="email" id="email" required>
+      <label for="message">Message</label>
+      <textarea id="message" rows="4" required></textarea>
+      <button type="submit" class="btn-primary">Send</button>
+      <p class="form-status" id="formStatus"></p>
+    </form>
+  </div>
+</section>
+ 
+<footer class="footer">
+  <p>&copy; 2026 Hearth & Grind Coffee Co.</p>
+</footer>
+ 
+<script src="script.js"></script>
+</body>
+</html>
